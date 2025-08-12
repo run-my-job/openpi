@@ -1,14 +1,8 @@
 name: pre-commit
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - "*"
+on: push
 jobs:
   pre-commit:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     env:
       GIT_LFS_SKIP_SMUDGE: true
     steps:
